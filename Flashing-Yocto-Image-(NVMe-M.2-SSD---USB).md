@@ -27,7 +27,7 @@ sudo apt install bmap-tools
    **Note :** Make sure the USB is formatted before proceeding installation and unmounting the USB drive.
 
    ```shell
-   $ bmaptool copy --bmap adlink-image-validation-comhpc.wic.bmap adlink-image-validation-comhpc.wic.gz /dev/sda ( X should be replaced with respect device like sda, sdc or sdd )
+   $ bmaptool copy --bmap adlink-image-validation-comhpc.wic.bmap adlink-image-validation-*.wic.gz /dev/sda ( X should be replaced with respect device like sda, sdc or sdd )
    For Example: ( USB Device  uses /dev/sda device node )
    ```
 
@@ -41,8 +41,8 @@ sudo apt install bmap-tools
 
 **4**. copy the Yocto Images into`"</media/<directory>/root>"` using the following commands.
    ```shell
-   $ sudo cp <Image_Downloaded_Directory>adlink-image-validation-comhpc.wic.gz </media/<directory>/root/home>
-   $ sudo cp <Image_Downloaded_Directory>adlink-image-validation-comhpc.wic.bmap </media/<directory>/root/home>
+   $ sudo cp <Image_Downloaded_Directory>adlink-image-validation-*.wic.gz </media/<directory>/root/home>
+   $ sudo cp <Image_Downloaded_Directory>adlink-image-validation-*.wic.bmap </media/<directory>/root/home>
    ```
 
 **5**. After copying the image and bmap file onto the USB drive, type the **"sync"** command on the terminal before removing it from the host device.
@@ -63,15 +63,11 @@ sudo apt install bmap-tools
 2. Flash the image to the target’s NVMe M.2 SSD using the following bmaptool command:
 
    ```shell
-   $ cd  /
-   $ bmaptool copy --bmap /home/adlink-image-validation-comhpc.wic.bmap /home/adlink-image-validation-comhpc.wic.gz /dev/nvme0n1
+   $ cd  /home
+   $ bmaptool copy --bmap adlink-image-validation-*.wic.bmap adlink-image-validation-*.wic.gz /dev/nvme0n1
    ```
 
 3. Reboot your host system using the following command.
-
-   ```shell
-   $ reboot
-   ```
 
 <br>
 
@@ -81,10 +77,11 @@ sudo apt install bmap-tools
 
    - Press **[Esc]** key while booting to get the boot manger
 
-   - Go into **Boot Manger > Select your USB Drive > NVMe M.2 SSD Boot**
+   - Go into **Boot Manger > Select your NVMe M.2 Device**
 
+**2** Select "**NVMe M.2 SSD Boot: COM-HPC AVA Yocto Image**"  in Grub Menu
 
-**2**. Log in as *root* with NO password to finish.
+**3**. Log in as *root* with NO password to finish.
 
 <br>
 
@@ -121,6 +118,7 @@ sudo apt install bmap-tools
    - Press **【Esc】** while booting to get the boot manger
 
    - Go into **Boot Manger > Select your USB Drive > USB Boot**
+
 
 **2**. Log in as *root* with NO password via VGA Display.
 
