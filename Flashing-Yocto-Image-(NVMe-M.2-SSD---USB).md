@@ -27,7 +27,7 @@ sudo apt install bmap-tools
    **Note :** Make sure the USB is formatted before proceeding installation and unmounting the USB drive.
 
    ```shell
-   $ bmaptool copy --bmap adlink-image-validation-comhpc.wic.bmap adlink-image-validation-*.wic.gz /dev/sda ( X should be replaced with respect device like sda, sdc or sdd )
+   $ bmaptool copy --bmap adlink-image-validation-*.wic.bmap adlink-image-validation-*.wic.gz /dev/sda ( X should be replaced with respect device like sda, sdc or sdd )
    For Example: ( USB Device  uses /dev/sda device node )
    ```
 
@@ -67,7 +67,7 @@ sudo apt install bmap-tools
    $ bmaptool copy --bmap adlink-image-validation-*.wic.bmap adlink-image-validation-*.wic.gz /dev/nvme0n1
    ```
 
-3. Reboot your host system using the following command.
+3. Reboot your host system.
 
 <br>
 
@@ -100,7 +100,7 @@ sudo apt install bmap-tools
    **Note :** Make sure the USB is formatted before proceeding installation and unmounting the USB drive.
 
    ```shell
-   $ bmaptool copy --bmap adlink-image-validation-comhpc.wic.bmap adlink-image-validation-comhpc.wic.gz /dev/sda ( X should be replaced with respect device like sda, sdc or sdd )
+   $ bmaptool copy --bmap adlink-image-validation-*.wic.bmap adlink-image-validation-*.wic.gz /dev/sda ( X should be replaced with respect device like sda, sdc or sdd )
    ```
 
 **3**. Once completed, replug your USB drive (bootable drive) into your host system. You should see 3 partitions as exemplified below.
