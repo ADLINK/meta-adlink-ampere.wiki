@@ -36,6 +36,6 @@ $ cd COM-HPC-ALT
 
 2.2 Build via Kas
 ```sh
-$ kas build ava_flasher.yml
+$ kas build ava_aadp.yml
 ```
 2.3 Image is generated as adlink-image-validation-*.wic.gz in <build_dir>/tmp/deploy/image/ava/.```
