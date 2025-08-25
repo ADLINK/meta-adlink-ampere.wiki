@@ -37,7 +37,7 @@ $ git clone https://github.com/ADLINK/meta-adlink-ampere.git -b scarthgap
 ```sh
 $ cd $HOME/COM-HPC-ALT/meta-adlink-ampere
 $ git clone https://gitlab.com/soafee/ewaol/meta-ewaol.git -b scarthgap 
-$ cd ..
+
 ```
 
 2.2 Build via Kas
